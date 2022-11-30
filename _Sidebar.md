@@ -9,7 +9,7 @@
 
 <h1>Project specification</h1>
  <ul>
-   <li><a href="" target='_blank'>팀 노션 페이지</a></li>
+   <li><a href="https://codestates.notion.site/c963cdee53b448dd9cc31f45b5d6aa01" target='_blank'>팀 노션 페이지</a></li>
    <li><a href="https://docs.google.com/spreadsheets/d/1XHOwL59ayPTeAupXuuO4gggE1caJElus1mMg5XToECQ/edit#gid=447343731" target='_blank'>API 명세서</a></li>
    <li><a href="기술-스택" target='_blank'>기술 스택</a></li>
  </ul>
